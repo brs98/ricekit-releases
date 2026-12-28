@@ -1,23 +1,23 @@
 {
-  "version": "0.2.4",
+  "version": "0.3.0",
   "notes": "See the [changelog](https://ricekit.app/changelog) for details.\n\nThe DMG is signed with an Apple Developer ID certificate and notarized by Apple.\n",
-  "pub_date": "2026-06-08T05:08:47Z",
+  "pub_date": "2026-12-28T03:58:40Z",
   "platforms": {
     "darwin-aarch64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHlGY3l1WjFBWXd1aGpBRXYrK0ZPWW9vaGlERndYT2lPTE5JZVFDMm9uVXVlY1RYaFhpclM5WHppdXIrRnlIVjRQTDFBNkU4R0g1OGFEWjUxSTRlaFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgwODk1MjU4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CkF4SDZ4dk5LV0duRWJkY2VTc243YVQxL05DUU1BdGUxTTQ2QzN5MTIzRzV1b2RXNlE4bjZCMS9iSFVTa1N3NndDZXQzZHd3TVJRanQ5enZPNU1haUJnPT0K",
-      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.2.4/RiceKit.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHpubXIvZjducUE4WVIwQVpPYTlVWXB6UkFycm9iU0VOWS9mY2lkUmQzdmJpekFPSUZvRFpKQzlKWXZ6MzZiT1ArUnFTU29SMGlwbWNpREh3KzlwNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMwMTY4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKalFlUUtuaytQRlNDSW9QUGtQbHdna09BTUVWZ0dqQVEyUlVnZktxTEh5b3BBOWJvTVVPY0JJdDBlVjk5aGJCWlZldTdtQ3lBNVVWV3hycmhQSTdLQXc9PQo=",
+      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.3.0/RiceKit.app.tar.gz"
     },
     "darwin-x86_64-app": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHlGY3l1WjFBWXd1aGpBRXYrK0ZPWW9vaGlERndYT2lPTE5JZVFDMm9uVXVlY1RYaFhpclM5WHppdXIrRnlIVjRQTDFBNkU4R0g1OGFEWjUxSTRlaFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgwODk1MjU4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CkF4SDZ4dk5LV0duRWJkY2VTc243YVQxL05DUU1BdGUxTTQ2QzN5MTIzRzV1b2RXNlE4bjZCMS9iSFVTa1N3NndDZXQzZHd3TVJRanQ5enZPNU1haUJnPT0K",
-      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.2.4/RiceKit.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHpubXIvZjducUE4WVIwQVpPYTlVWXB6UkFycm9iU0VOWS9mY2lkUmQzdmJpekFPSUZvRFpKQzlKWXZ6MzZiT1ArUnFTU29SMGlwbWNpREh3KzlwNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMwMTY4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKalFlUUtuaytQRlNDSW9QUGtQbHdna09BTUVWZ0dqQVEyUlVnZktxTEh5b3BBOWJvTVVPY0JJdDBlVjk5aGJCWlZldTdtQ3lBNVVWV3hycmhQSTdLQXc9PQo=",
+      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.3.0/RiceKit.app.tar.gz"
     },
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHlGY3l1WjFBWXd1aGpBRXYrK0ZPWW9vaGlERndYT2lPTE5JZVFDMm9uVXVlY1RYaFhpclM5WHppdXIrRnlIVjRQTDFBNkU4R0g1OGFEWjUxSTRlaFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgwODk1MjU4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CkF4SDZ4dk5LV0duRWJkY2VTc243YVQxL05DUU1BdGUxTTQ2QzN5MTIzRzV1b2RXNlE4bjZCMS9iSFVTa1N3NndDZXQzZHd3TVJRanQ5enZPNU1haUJnPT0K",
-      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.2.4/RiceKit.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHpubXIvZjducUE4WVIwQVpPYTlVWXB6UkFycm9iU0VOWS9mY2lkUmQzdmJpekFPSUZvRFpKQzlKWXZ6MzZiT1ArUnFTU29SMGlwbWNpREh3KzlwNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMwMTY4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKalFlUUtuaytQRlNDSW9QUGtQbHdna09BTUVWZ0dqQVEyUlVnZktxTEh5b3BBOWJvTVVPY0JJdDBlVjk5aGJCWlZldTdtQ3lBNVVWV3hycmhQSTdLQXc9PQo=",
+      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.3.0/RiceKit.app.tar.gz"
     },
     "darwin-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHlGY3l1WjFBWXd1aGpBRXYrK0ZPWW9vaGlERndYT2lPTE5JZVFDMm9uVXVlY1RYaFhpclM5WHppdXIrRnlIVjRQTDFBNkU4R0g1OGFEWjUxSTRlaFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzgwODk1MjU4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CkF4SDZ4dk5LV0duRWJkY2VTc243YVQxL05DUU1BdGUxTTQ2QzN5MTIzRzV1b2RXNlE4bjZCMS9iSFVTa1N3NndDZXQzZHd3TVJRanQ5enZPNU1haUJnPT0K",
-      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.2.4/RiceKit.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUeU1saGJmTllCTHpubXIvZjducUE4WVIwQVpPYTlVWXB6UkFycm9iU0VOWS9mY2lkUmQzdmJpekFPSUZvRFpKQzlKWXZ6MzZiT1ArUnFTU29SMGlwbWNpREh3KzlwNWdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDMwMTY4CWZpbGU6UmljZUtpdC5hcHAudGFyLmd6CXZlcnNpb246MC4zLjAKalFlUUtuaytQRlNDSW9QUGtQbHdna09BTUVWZ0dqQVEyUlVnZktxTEh5b3BBOWJvTVVPY0JJdDBlVjk5aGJCWlZldTdtQ3lBNVVWV3hycmhQSTdLQXc9PQo=",
+      "url": "https://github.com/brs98/ricekit-releases/releases/download/v0.3.0/RiceKit.app.tar.gz"
     }
   }
 }
