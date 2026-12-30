@@ -9,9 +9,9 @@ Please do **not** open public GitHub issues for security vulnerabilities.
 ## Scope
 
 **In scope:**
-- The RiceKit desktop app, CLI, and daemon binaries distributed from this repository
+- The RiceKit app, with its helpers and the `ricekit` command, as distributed from this repository
 - The auto-update manifest and signature verification flow
-- License activation and validation against LemonSqueezy
+- License activation and validation with Polar
 
 **Out of scope:**
 - Issues that require physical access to an unlocked Mac
