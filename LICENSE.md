@@ -2,8 +2,8 @@
 
 The binaries distributed in this repository are © 2026 RiceKit. All rights reserved.
 
-These binaries are licensed under the RiceKit End-User License Agreement, presented during installation and accepted at first run. Possession of a binary does not grant rights to redistribute, modify, reverse-engineer, or use beyond the trial period without a valid license key.
+RiceKit is proprietary software. Its source code is not distributed. The terms for using it, including what is free and what needs a license, are at [ricekit.app/terms](https://ricekit.app/terms).
 
-The RiceKit source code is proprietary and is not distributed. The themes, templates, and integrations bundled with the app are sourced from the public [ricekit-community](https://github.com/brs98/ricekit-community) repository and are subject to their respective licenses.
+Third-party components bundled with the app, and the content of the public [ricekit-community](https://github.com/brs98/ricekit-community) repository, are subject to their own licenses.
 
-For commercial license inquiries: support@ricekit.app
+For license questions: support@ricekit.app

@@ -6,13 +6,13 @@ The RiceKit source code is closed and lives in a private repository. Only releas
 
 ## Install
 
-Download the latest DMG from [Releases](https://github.com/brs98/ricekit-releases/releases/latest) or use the stable redirect once the marketing site is live:
+Download the latest DMG from [Releases](https://github.com/brs98/ricekit-releases/releases/latest) or with this link, which always gives the newest version:
 
 ```
 https://download.ricekit.app/latest
 ```
 
-After mounting the DMG, drag **RiceKit.app** into `/Applications` and launch it. You'll get a 7-day full-feature trial — no account or credit card required.
+After mounting the DMG, drag **RiceKit.app** into `/Applications` and launch it. RiceKit needs macOS 14 or newer. You can try everything for 14 days, without an account or a card.
 
 ## Changelog
 
@@ -39,7 +39,7 @@ Format follows the [Tauri updater spec](https://v2.tauri.app/plugin/updater/).
 
 ## Buy a license
 
-After the trial ends, activate a license to keep using RiceKit. $29 one-time, no subscription, one license activates up to 2 Macs.
+Themes, wallpapers, app colors and the launcher are free, also after the 14 days. Tiling, the bar, window borders, RiceKit's Dock, Rices, the schedule and integrations need a license: $29 once, no subscription, for up to 2 Macs.
 
 [Buy RiceKit →](https://buy.ricekit.app)
 
