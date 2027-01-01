@@ -6,7 +6,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thanks for reporting a bug! Please fill out the fields below.
+        Thanks for reporting a bug. Please fill out the fields below.
 
         For licensing or billing questions, email **support@ricekit.app** instead.
 
@@ -14,8 +14,8 @@ body:
     id: version
     attributes:
       label: RiceKit version
-      description: Found in Settings → About, or run `ricekit --version`
-      placeholder: e.g. 1.2.3
+      description: In RiceKit, open Settings and look under About RiceKit. Or run `ricekit --version`.
+      placeholder: e.g. 0.6.1
     validations:
       required: true
 
@@ -32,7 +32,7 @@ body:
     attributes:
       label: Architecture
       options:
-        - Apple Silicon (M1/M2/M3/M4)
+        - Apple silicon (M1 or later)
         - Intel
     validations:
       required: true
@@ -68,5 +68,6 @@ body:
     attributes:
       label: Logs
       description: |
-        Include relevant log output. Find logs at `~/Library/Logs/RiceKit/` or run the CLI with `--verbose`.
+        Optional. The logs are in `~/.config/ricekit/logs/`. If the problem also happens with a `ricekit` command in Terminal, run it with `--verbose` and paste what it prints.
+        Remove anything private, such as your license key, before you paste.
       render: shell
