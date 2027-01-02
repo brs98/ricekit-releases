@@ -1,6 +1,6 @@
 # License
 
-The binaries distributed in this repository are © 2026 Brandon Southwick. All rights reserved.
+The binaries distributed in this repository are © 2026 RiceKit. All rights reserved.
 
 RiceKit is proprietary software. Its source code is not distributed. The terms for using it, including what is free and what needs a license, are at [ricekit.app/terms](https://ricekit.app/terms).
 
